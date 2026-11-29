@@ -1,5 +1,7 @@
 # News and Media Mention Monitor MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-news-media-mention-monitor/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-news-media-mention-monitor)
+
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-news-media-mention-monitor)](https://www.npmjs.com/package/@mambalabsdev/mcp-news-media-mention-monitor) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-news-media-mention-monitor)](https://github.com/mambalabsdev/mcp-news-media-mention-monitor/blob/main/LICENSE)
 
 <a href="https://mcprush.com/to/mcp-news-media-mention-monitor?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/mcp-news-media-mention-monitor/card.svg" alt="News and Media Mention Monitor MCP server" /></a>
