@@ -206,7 +206,7 @@ server.registerTool(
       "Find news articles about companies, brands, people, or topics from Google News. Give queries (1 to 50 search terms; quotes for an exact phrase) and optionally since_days, country, language, only_new, and state_key. Returns one row per article: title, outlet, outlet_domain, published_at, publisher_url and publisher_domain (the article on the publisher's own site), google_url, sentiment (headline only), is_new, and matched_queries. With only_new true, articles returned by an earlier call with the same state_key are skipped and not charged. When no article is returned, one free summary row says why. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per article returned plus a run start fee.",
     annotations: {
       title: "Monitor news mentions",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
