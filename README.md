@@ -8,6 +8,8 @@
 
 An MCP server for the Mamba Labs News and Media Mention Monitor actor on Apify. Give it company names, brands, people, or topics. It reads Google News for each one and returns one row per article: headline, outlet, date, the publisher's own URL and domain, and a headline sentiment label. Each row also carries `outlet_tier` (tier 1 outlet, press release wire, or other) and `share_of_voice_pct`, the query's share of all matches in the call. With only_new on, a repeat call with the same state_key returns only articles it has not returned before.
 
+![News and Media Mention Monitor output sample](docs/screenshots/news-media-mention-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
